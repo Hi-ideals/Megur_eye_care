@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ – Megur Eye Care Centre</title>
+  <meta name="description" content="Find answers to frequently asked questions about Cataract, Glaucoma, and Diabetic Retinopathy at Megur Eye Care Centre.">
+  <link rel="icon" href="images/Megurelogo3.png">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
+  <style>
+    .faq-content-section {
+      padding: 80px 0;
+      background: #f8fafe;
+      min-height: 600px;
+    }
+    .faq-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 45px;
+      flex-wrap: wrap;
+    }
+    .faq-tab-btn {
+      background: #fff;
+      border: 1px solid #e0e8f5;
+      color: var(--primary);
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(41,22,111,0.03);
+    }
+    .faq-tab-btn:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+    .faq-tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 8px 20px rgba(41,22,111,0.15);
+    }
+    .faq-category-content {
+      display: none;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+    .faq-category-content.active {
+      display: block;
+      animation: fadeIn 0.4s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Accordion Item Styling */
+    .faq-item {
+      background: #fff;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 20px rgba(41,22,111,0.03);
+      border: 1px solid #eef2fa;
+      overflow: hidden;
+      transition: all 0.3s;
+    }
+    .faq-item:hover {
+      box-shadow: 0 8px 25px rgba(41,22,111,0.06);
+      border-color: #dee5f2;
+    }
+    .faq-header {
+      padding: 22px 28px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--dark);
+      font-family: 'Rajdhani', sans-serif;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      user-select: none;
+      transition: background 0.3s;
+    }
+    .faq-header:hover {
+      background: #fafbfe;
+    }
+    .faq-icon {
+      font-size: 14px;
+      color: var(--primary);
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #f0eeff;
+      transition: all 0.3s;
+      flex-shrink: 0;
+    }
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .faq-body-inner {
+      padding: 0 28px 24px;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--text);
+    }
+    .faq-item.active {
+      border-color: var(--primary);
+    }
+    .faq-item.active .faq-header {
+      background: #fafbfe;
+    }
+    .faq-item.active .faq-icon {
+      background: var(--primary);
+      color: #fff;
+      transform: rotate(45deg); /* rotates plus to look like minus/close */
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div id="hdr"></div>
+<script>
+var h='<header class="site-header-wrap"><div class="header-top-bar"><div class="hdr-container"><div class="hdr-row"><div class="site-branding"><a href="index.html"><img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" height="49" onerror="this.style.display=\'none\'"></a></div><ul class="contact-layout3-mid"><li><div class="contact-item-inner"><i class="fas fa-phone"></i><div><div class="ci-label">any question:</div><div class="ci-value">8884484200, 9483442703</div></div></div></li><li><div class="contact-item-inner"><i class="fas fa-map-marker-alt"></i><div><div class="ci-label">Address</div><div class="ci-value">Bidar - Basvakalyan - Zahirabad</div></div></div></li><li><div class="contact-item-inner"><i class="far fa-clock"></i><div><div class="ci-label">Mon - Fri:</div><div class="ci-value">10.00am - 08.00pm</div></div></div></li><li><a href="appointment.html" class="btn-appt-hdr">Appointment <i class="fa fa-angle-right"></i></a></li></ul></div></div></div><div class="main-nav-bar"><div class="hdr-container nav-container"><div class="mobile-brand"><a href="index.html"><img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" height="38" onerror="this.style.display=\'none\'"></a></div><nav id="site-navigation"><ul class="main-menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="doctors.html">Doctors</a></li><li class="has-sub"><a href="#">Education</a><ul class="sub-menu"><li class="has-sub"><a href="#">Fellowship program <i class="fa fa-angle-right" style="float: right; margin-top: 4px;"></i></a><ul class="sub-menu sub-sub"><li><a href="short-term-phaco-fellowship-programmes.html">Short Term Phaco Fellowship Programmes</a></li><li><a href="long-term-fellowship-programmes.html">Long Term Cataract Surgery Fellowship Programmes</a></li><li><a href="comprehensive-ophthalmology.html">Comprehensive Ophthalmology</a></li></ul></li><li class="has-sub"><a href="#">International Applicants <i class="fa fa-angle-right" style="float: right; margin-top: 4px;"></i></a><ul class="sub-menu sub-sub"><li><a href="short-term-phaco-fellowship.html">Short Term Phaco Fellowship</a></li></ul></li><li><a href="publications.html">Publications</a></li></ul></li><li><a href="facilities.html">Facilities</a></li><li class="active"><a href="faq.html">FAQ</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav><div class="nav-right-actions"><button class="search-trigger" onclick="toggleSearch()"><i class="fas fa-search"></i></button><button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button></div></div></div></header>';
+document.getElementById('hdr').innerHTML=h;
+var mt=document.getElementById('menuToggle');var sn=document.getElementById('site-navigation');
+if(mt&&sn){mt.addEventListener('click',function(){sn.classList.toggle('nav-open');mt.classList.toggle('open');});}
+</script>
+
+<!-- INNER BANNER -->
+<div class="inner-banner">
+  <div class="sec-container">
+    <h1>Frequently Asked Questions</h1>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep"><i class="fa fa-angle-right"></i></span>
+      <span class="current">FAQ</span>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ SECTION -->
+<section class="faq-content-section">
+  
+  <div class="faq-tabs">
+    <button class="faq-tab-btn active" onclick="showCategory('retinopathy')">Diabetic Retinopathy & Cataract</button>
+    <button class="faq-tab-btn" onclick="showCategory('glaucoma')">Glaucoma</button>
+    <button class="faq-tab-btn" onclick="showCategory('cataract')">Cataract</button>
+  </div>
+
+  <!-- CATEGORY 1: Diabetic Retinopathy And Cataract -->
+  <div class="faq-category-content active" id="cat-retinopathy">
+    
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>I am a diabetic. I am told that I have a cataract. Do I have to get a retina check up before surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Yes, one can have a cataract and also co-existing diseases like diabetic retinopathy and also glaucoma. One should undergo a comprehensive evaluation of the eye before cataract surgery.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>I am a diabetic and I have been told that I have cataract, but was advised that I would require a retina evaluation after cataract surgery? Is this the correct approach?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          NO. It is always advisable to undergo retinal evaluation before cataract surgery.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>I was told that I have a cataract and diabetic retinopathy. Should I get retinopathy treated first or cataract first?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          It is always advisable to get the retinal assessment done before surgery and stage the retinopathy, take treatment for diabetic retinopathy if necessary before cataract surgery. Sometimes the cataract may be too dense to thoroughly assess and treat a retinal condition. Only in such cases cataract surgery can be done prior to retinal treatment.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>I was told that I have cataract and diabetic retinopathy? Who gets to decide if diabetic retinopathy requires any treatment?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Retina specialist after evaluation and relevant investigations can decide if the retinopathy requires treatment before cataract surgery. It is advisable to have a consultation with a retina specialist before cataract surgery if there is retinopathy.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can one assess retinopathy when there is a cataract?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Unless the cataract is very dense or a mature cataract with absolutely no view of the fundus, in most of the other cases one can assess the retina and stage the diabetic retinopathy fairly accurately even in the presence of cataract.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What investigations are required to diagnose diabetic retinopathy in a patient?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Indirect ophthalmoscopy, slit lamp biomicroscopy, Optical coherence Tomography (OCT), fluorescein angiography, OCT angiography. They are done and interpreted by retina specialists.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the danger if diabetic retinopathy is not treated prior to doing a cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Cataract surgery may lead to progression of the diabetic retinopathy and may even worsen a pre-existing macular edema (swelling of the central part of the eye due to diabetes). Therefore where possible it is always advisable to treat diabetic retinopathy first.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is treatment required for diabetic retinopathy?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Depending on the stage of retinopathy, the retina Specialist may advise retinal laser or intravitreal injection. In case the diabetic retinopathy has progressed to a tractional retinal detachment or a non clearing vitreous hemorrhage (bleeding inside the eye), a combined cataract and retina surgery is advised.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>How different is cataract surgery in a patient with diabetes?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          In diabetics the cataract progresses faster and hence cataracts are more dense than those in patients without diabetes. In some cases the pupil fails to dilate adequately. Since patients are at risk of diabetic retinopathy, early cataract surgery is advisable in diabetics so that their retinal evaluation is not hampered by the cataract and can be done adequately.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What precautions should be taken by diabetics before a cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Fasting blood sugar of less than 140 and post prandial of less than 200 is recommended. This reduces the chance of infection and helps in better healing.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>I have been diagnosed with diabetic retinopathy and was advised injections in my eyes. Do I really need them?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Not all cases of diabetic retinopathy need treatment. Few cases wherein one has accumulation of fluid within the retinal layers (diabetic maculopathy), injections are advised.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Is there any other treatment modality other than injections?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Yes. Early stages of retinopathy do not warrant any treatment unless there is accumulation of fluid. Observation with strict control of sugars is what is needed. Fluid in the retinal layers that is not encroaching the centre of one’s retina or is away from the retinal centre can be observed or in severe cases can be managed with laser treatment.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>When are injections advised in diabetic maculopathy?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          In cases where the fluid accumulates at the center causing increase in retinal thickness and with visual disturbances.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the role of injections in diabetic retinopathy?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Injections help to reduce the fluid and also cause regression of new (abnormal) blood vessels that develop on the surface of the retina.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Do I need to take injections lifelong?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          No. The role of injections is to reduce the fluid level. In the initial treatment phase one would need frequent injections. However one should also focus on controlling the metabolic parameters like hypertension, diabetes, cholesterol levels and any kidney disease (creatinine levels). Once a stable point is reached in the eye, one can avoid injections. However a lifelong retina check up is mandatory to follow up the condition and get treated as and when required based on the eye condition.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>I have been diagnosed with diabetic maculopathy and my doctor has advised injections in my eye? How many injections do I need?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          The number of injections one would need varies from individual to individual. Several factors are to be taken into consideration like how our retina responds to the injection, maintaining stable blood sugars and other factors like hypertension, cholesterol and kidney disease.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Do I need to take injections monthly?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Yes. Monthly injections are mandatory until the retinal reaches a stable point. Usually the next injection is to be planned prior to the weaning off effect of the previous injection.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>On an average how many injections one would need?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Though this varies, it usually ranges around 8-12 over a period of first two years.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Initially I was being treated with one type injection and have received about 5 injections. Still the fluid has not come down and now the doctor has changed the injection? What could be the reason?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Sometimes one’s retina does not respond to one type of drug. Ideally non response to injections has been defined as no reduction or minimal response to the drug only after 6 injections. However with the availability of newer drugs one might consider shifting you to a different drug early.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>I have got retinal detachment secondary to diabetes and my doctor has advised injection in my eye prior to the surgery? Is it an ideal practice?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Injections prior to diabetic vitrectomies are given only in advanced cases wherein one’s retina has higher chances to bleed. Injections are given in these cases to reduce the risk of severe bleeding during surgery. However one must be cautious as the surgery has to be planned within 5 days from the date of injection. Sometimes one might prefer giving injection during the surgery.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Are there no side effects with injections?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          No procedure would ever come free of side effects. One needs to assess the risks and benefits before opting for any treatment. Side effects of injections are usually related to the eye like infection (sometimes vision threatening), cataract, increase in the intraocular pressure and rarely retinal detachment. Absorption of the minute amounts of drug given into the eye into the blood happens rarely that can cause systemic side effects like stroke, worsening of already compromised kidney function.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What are the different types of injections?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Overall there are two classes of injection: anti-VEGFs (anti-vascular endothelial growth factors) and steroids.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Which is the best injection?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Depending on your retinal condition, the amount of fluid, chronicity (since when the fluid is persisting), any systemic limitation your doctor would advise the injection which is appropriate to your eye.
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CATEGORY 2: Glaucoma -->
+  <div class="faq-category-content" id="cat-glaucoma">
+    
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>How long does it take to become blind from glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Glaucoma is a slowly progressing problem. On average, untreated Glaucoma takes around 10-15 years to advance from early damage to total blindness. With an IOP (Intraocular Pressure) of 21-25 mmHg it takes 15 years to progress, an IOP of 25-30 mmHg around seven years, and pressure more than 30 mmHg takes three years. Glaucoma can also occur at normal eye pressure; progression to blindness is even slower in this variant.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What can happen if you have glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Glaucoma is the name of a group of eye diseases that leads to vision impairment or total blindness if left untreated as it is a disease of the nerve (optic nerve) that gives us all forms of sight – vision, colour vision, and side vision.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Is glaucoma curable?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Glaucoma is not curable but it is controllable, like diabetes and hypertension. To prevent or slow down further damage, regular eye examination, eye drops, laser procedures, pills or surgical operations as determined by your doctor can help. To detect advancement and to restrict further side vision loss, regular eye examinations are effective.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can glaucoma be stopped?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Blindness can be prevented if it is recognised in the initial stage. Medications can slow down the progression of glaucoma by reducing elevated intraocular pressure (IOP) as this restricts further damage to the optic nerve.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the first sign of glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Most types of glaucoma have no symptoms. However, there is an acute variety that can cause severe eye pain, blurred vision, headache, nausea, and vomiting; this is preceded by halos around lights.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the best vitamin to take for glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          There are no specific vitamin supplements that prevent glaucoma. In this case, one needs to incorporate supplements like B-complex, Calcium, Zinc, Magnesium, Vitamin A, C, and E in the diet.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can glaucoma be caused by stress?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          There are no studies that prove the role of stress as a contributing factor in causing glaucoma.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the best eye drops for glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          This will be determined by your doctor, taking into account your age, your general health and how much damage already exists for a given eye pressure.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the best medicine for glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          This will be determined by your doctor, taking into account your age, your general health and how much damage already exists for a given eye pressure.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What foods to avoid if you have glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          No food item has been specifically implicated in the causation of glaucoma. Healthcare professionals cite restriction in consumption of certain foods. Such foods contain saturated fatty acids and Trans fats; excessive alcohol and coffee should also be avoided.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the common age for glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Glaucoma can occur irrespective of age-group, but the risk increases with advancing age. Usually, open-angle glaucoma affects people aged above 40; primary congenital glaucoma affects 1 in 10,000, and juvenile open-angle glaucoma affects 1 in 50,000.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>How do you keep glaucoma from getting worse?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Preventing glaucoma from getting worse is not difficult. Regular eye examinations and being regular with treatment (if prescribed) are important.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>How serious is glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Glaucoma occurs when the optic nerve is damaged; this damage is permanent and irreversible and can result in blindness either partially or entirely. However early diagnosis might save your eye from losing vision.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can eye drops for glaucoma affect the heart?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Yes, certain eye drops can cause heart problems. They have the potential to reduce heartbeat and alter blood pressure. If you inform your doctor of your general health, such a drug will not be prescribed.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the normal pressure in the eye?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Normal pressure in the eye ranges from 6-21 mmHg. Glaucomatous damage of nerve can take place in normal pressures also.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What causes high pressure in the eye?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          The imbalance between the production of eye fluid called aqueous and its drainage can lead to an increase in eye pressure.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Is exercise good for glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Being fit is always good. A consistent aerobic program is essential to maintain the normal pressure of the eye.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can glaucoma kill anyone?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          No, glaucoma is not a life-threatening disease. However in advanced disease, due to extreme constriction of side vision, patients may experience a greater number of falls and accidents if not careful.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Is glaucoma more common in males or females?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Certain types of glaucoma are commoner in females, like angle closure glaucoma and normal pressure glaucoma.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can glaucoma progression be stopped?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Right treatment at the right time might help you control further damage to the eye. Lowering eye pressure can stop glaucoma progression.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Is green tea good for glaucoma?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          There is no absolute conclusion about the research but yes, a good hot cup of green tea might lower the risk of eye diseases. Catechins in green tea reduce harmful oxidative stress in the eye.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What are the symptoms of high eye pressure?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Only acute angle closure has symptoms like vomiting, blurred vision, extreme head and eye pain, nausea, and sudden sight loss. Otherwise, most glaucomas are symptomless in the early stages.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the best vitamin to take for glaucoma? (Alternative view)</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Vitamins like A and B, found in green leafy vegetables, can be of greater advantage if consumed abundantly. Even Vitamin C and E can also be added to the diet to prevent glaucoma.
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CATEGORY 3: Cataract -->
+  <div class="faq-category-content" id="cat-cataract">
+    
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>How long does it take for the eye to heal after cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          If you have had cataract surgery, it usually requires 3 weeks to heal completely. If you are asked to wear glasses, you cannot wear them until the eye has completely healed.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>When should you have cataracts removed?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Not all cataracts need to be removed. But if you experience a lack of clarity in vision during everyday tasks like driving, playing, etc., it is time you consider getting it removed.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What happens if cataracts are left untreated?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          If the cataract is left untreated, it impacts your routine life, leading to the danger of falls due to poor vision. In worst conditions, the cataract can leave you blind if ignored for a long time.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>How long does it take to recuperate from cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          It takes around 3 weeks to recuperate from cataract surgery.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can you go blind from cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Cataract surgery is the safest surgery of all surgeries being performed in the world. The success rate of a Cataract surgery is 98%. However, every surgery entails risks and cataract surgery is no exception. Endophthalmitis is the only complication that can cause permanent vision loss. Its incidence is less than 0.04% to 0.2% in individuals at risk. The incidence is further less in patients without any risk factors.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>How should I sleep after cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          After cataract surgery, it is advisable to avoid sleeping on the side of the operated eye for 24 hrs. Rubbing your eye or even getting water in it can aggravate the chances of infection. Post surgery, you should be careful for at least 2 weeks.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>How long does it take for blurriness to go away after cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          The blurriness (if any) after cataract surgery generally goes away within a week. If it still persists you must consult your doctor.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What is the average age for cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          The average age of cataract surgery depends on whether you’re residing in a tropical or a cold climate and the amount of sun exposure. People living in tropical climates like India tend to get cataracts at an earlier age. Having said that, the average age for cataract surgery would be 65. A US-based survey in 2004 cited the age group somewhere around 73-75.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Do cataracts grow back?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Once removed, cataracts never grow back. The posterior capsule, which is the support for the implanted intraocular lens (artificial lens) might opacify in some individuals after months to years after cataract surgery. This opacification of the capsule can be treated with a LASER procedure (Nd: YAG capsulotomy) in the outpatient department. Once done, the capsule never opacifies again.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Is cataract surgery painful?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          No, cataract surgery is not a painful procedure. It is always done under local (anesthetic injected near the eye) or topical (anesthesia with eye drops). Pressure sensation may persist after anesthesia, but patients do not generally experience any pain.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What are the dangers of cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          The risks involved in cataract surgery are retinal detachment, glaucoma, dislocation of artificial lens, inflammation, bleeding, and infection.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>What are the side effects of cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          There are no side effects of cataract surgery. There might be late complications like swelling of the macula (central portion of the retina), inflammation, or opacification of the posterior capsule where the artificial lens is placed. These complications can be treated and vision restored.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can anyone take a shower after cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          You can take a shower after cataract surgery but water shouldn’t enter your eye, which means you cannot take a head bath for at least a week after cataract surgery.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-header">
+        <span>Can I wear my old glasses after cataract surgery?</span>
+        <div class="faq-icon"><i class="fa fa-plus"></i></div>
+      </div>
+      <div class="faq-body">
+        <div class="faq-body-inner">
+          Protective glasses are prescribed after cataract surgery. But for the purpose of reading, you can use your old glasses for up to 3 weeks until the refractive power of the operated eye stabilises, after which your doctor will prescribe new glasses.
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<div id="ftr"></div>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/918884484200" class="wa-fab" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button class="btt-btn" id="bttBtn"><i class="fa fa-angle-up"></i></button>
+
+<script>
+document.getElementById('ftr').innerHTML='<footer class="site-footer"> <div class="footer-top"> <div class="sec-container footer-grid"> <div class="fw col-info"> <img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" class="footer-logo" onerror="this.style.display=\'none\'"> <div class="footer-quick-links-section"> <h3>Quick Links</h3> <ul class="footer-quick-links-list"> <li><a href="career.html">Career</a></li> <li><span class="footer-static-text">Blog</span></li> <li><a href="video.html">Videos</a></li> <li><a href="testimonials.html">Testimonials</a></li> </ul> </div> <div class="helpline-wrapper"> <a href="tel:08482419161" class="mobile-only-link"><img src="images/Home/helpline umber.png" alt="Helpline Number 08482-419161" class="helpline-img"></a> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">MAIN BRANCH</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Behind akkamahadevi college, Bidar 585401 Karnataka, Mon. to Sat - 10:00 am to 3:00 pm, 4:00 pm to 8:00 pm, Sunday -10:00 am to 1:00 pm.</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>9483442703, 8884484200</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">PERIPHERAL CENTER</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Megur Eye Care Centre Tripurant Road, Basavakalyan 585327 Dist: Bidar KARNATAKA, Wed & Thur. 10:00 am. to 6:00 pm, Sunday - 10:00 am to 2:00 pm</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>9483442714, 8884484201</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">PERIPHERAL CENTER</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Megur Eye Care Centre Behind anurag theater, Zaheerabad 502 220 TELANGANA, Mon. to Sat -10:00 am. to 6:00 pm.</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>8884484202, 8884484224</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> </div> </div> <div class="footer-bottom"> <div class="sec-container"> <p>&copy; Copyright Megur Eye Care 2017. All Right Reserved. Designed and Developed by <a href="https://hiideals.com/" target="_blank">Hiideals</a></p> </div> </div> </footer>';
+
+var btn=document.getElementById('bttBtn');
+window.addEventListener('scroll',function(){btn.style.display=window.scrollY>300?'flex':'none';});
+btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+function toggleSearch(){var ex=document.querySelector('.search-overlay-div');if(ex){ex.remove();return;}var d=document.createElement('div');d.className='search-overlay-div';d.style.cssText='position:fixed;inset:0;background:rgba(41,22,111,.93);z-index:9999;display:flex;align-items:center;justify-content:center;';d.innerHTML='<div style="width:90%;max-width:560px;position:relative;"><input type="text" placeholder="Search…" autofocus style="width:100%;padding:18px 56px 18px 20px;font-size:22px;border:none;border-radius:4px;"><button onclick="this.closest(\'.search-overlay-div\').remove()" style="position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:30px;background:none;border:none;cursor:pointer;color:#666;">&times;</button></div>';d.addEventListener('click',function(e){if(e.target===d)d.remove();});document.body.appendChild(d);d.querySelector('input').focus();}
+
+function showCategory(catId) {
+  document.querySelectorAll('.faq-category-content').forEach(function(el) {
+    el.classList.remove('active');
+  });
+  document.querySelectorAll('.faq-tab-btn').forEach(function(el) {
+    el.classList.remove('active');
+  });
+  document.getElementById('cat-' + catId).classList.add('active');
+  event.currentTarget.classList.add('active');
+  
+  // Reset all other accordions
+  document.querySelectorAll('.faq-item').forEach(function(item) {
+    item.classList.remove('active');
+    item.querySelector('.faq-body').style.maxHeight = null;
+  });
+}
+
+function initAccordions() {
+  document.querySelectorAll('.faq-header').forEach(function(header) {
+    header.addEventListener('click', function() {
+      var item = this.parentElement;
+      var body = item.querySelector('.faq-body');
+      var isActive = item.classList.contains('active');
+      
+      // Close other items in the same category
+      var cat = item.closest('.faq-category-content');
+      cat.querySelectorAll('.faq-item').forEach(function(otherItem) {
+        if (otherItem !== item) {
+          otherItem.classList.remove('active');
+          otherItem.querySelector('.faq-body').style.maxHeight = null;
+        }
+      });
+      
+      if (isActive) {
+        item.classList.remove('active');
+        body.style.maxHeight = null;
+      } else {
+        item.classList.add('active');
+        body.style.maxHeight = body.scrollHeight + 'px';
+      }
+    });
+  });
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  initAccordions();
+});
+</script>
+</body>
+</html>

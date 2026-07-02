@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery – Megur Eye Care Centre</title>
+  <meta name="description" content="Explore our hospital branches, clinical environments, and advanced modular operating theatres at Bidar, Basavakalyan, and Zaheerabad.">
+  <link rel="icon" href="images/Megurelogo3.png">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
+  <style>
+    .gallery-content-section {
+      padding: 80px 0;
+      background: #f8fafe;
+      min-height: 600px;
+    }
+    .gallery-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 45px;
+      flex-wrap: wrap;
+    }
+    .gallery-tab-btn {
+      background: #fff;
+      border: 1px solid #e0e8f5;
+      color: var(--primary);
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(41,22,111,0.03);
+    }
+    .gallery-tab-btn:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+    .gallery-tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 8px 20px rgba(41,22,111,0.15);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+    @media (max-width: 991px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .gallery-item {
+      position: relative;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(41,22,111,0.05);
+      aspect-ratio: 3/2;
+      cursor: pointer;
+      transition: all 0.4s ease;
+      display: block;
+    }
+    .gallery-item.hide {
+      display: none;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(41, 22, 111, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+    .gallery-icon-btn {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--yellow, #fcb900);
+      color: #111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transform: scale(0.8);
+      transition: all 0.4s ease;
+    }
+    .gallery-item:hover .gallery-icon-btn {
+      transform: scale(1);
+    }
+    
+    /* Premium Lightbox Modal */
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 17, 30, 0.95);
+      z-index: 99999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .lightbox-modal.active {
+      display: flex;
+      opacity: 1;
+    }
+    .lightbox-content {
+      max-width: 85%;
+      max-height: 80vh;
+      position: relative;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .lightbox-content img {
+      max-width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      display: block;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 25px;
+      right: 30px;
+      font-size: 38px;
+      color: #fff;
+      cursor: pointer;
+      background: none;
+      border: none;
+      transition: color 0.3s;
+      z-index: 100000;
+    }
+    .lightbox-close:hover {
+      color: var(--yellow, #fcb900);
+    }
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: none;
+      font-size: 30px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s;
+      z-index: 100000;
+    }
+    .lightbox-nav:hover {
+      background: rgba(255, 255, 255, 0.3);
+      color: var(--yellow, #fcb900);
+    }
+    .lightbox-prev {
+      left: 30px;
+    }
+    .lightbox-next {
+      right: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div id="hdr"></div>
+<script>
+var h='<header class="site-header-wrap"><div class="header-top-bar"><div class="hdr-container"><div class="hdr-row"><div class="site-branding"><a href="index.html"><img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" height="49" onerror="this.style.display=\'none\'"></a></div><ul class="contact-layout3-mid"><li><div class="contact-item-inner"><i class="fas fa-phone"></i><div><div class="ci-label">any question:</div><div class="ci-value">8884484200, 9483442703</div></div></div></li><li><div class="contact-item-inner"><i class="fas fa-map-marker-alt"></i><div><div class="ci-label">Address</div><div class="ci-value">Bidar - Basvakalyan - Zahirabad</div></div></div></li><li><div class="contact-item-inner"><i class="far fa-clock"></i><div><div class="ci-label">Mon - Fri:</div><div class="ci-value">10.00am - 08.00pm</div></div></div></li><li><a href="appointment.html" class="btn-appt-hdr">Appointment <i class="fa fa-angle-right"></i></a></li></ul></div></div></div><div class="main-nav-bar"><div class="hdr-container nav-container"><div class="mobile-brand"><a href="index.html"><img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" height="38" onerror="this.style.display=\'none\'"></a></div><nav id="site-navigation"><ul class="main-menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="doctors.html">Doctors</a></li><li class="has-sub"><a href="#">Education</a><ul class="sub-menu"><li class="has-sub"><a href="#">Fellowship program <i class="fa fa-angle-right" style="float: right; margin-top: 4px;"></i></a><ul class="sub-menu sub-sub"><li><a href="short-term-phaco-fellowship-programmes.html">Short Term Phaco Fellowship Programmes</a></li><li><a href="long-term-fellowship-programmes.html">Long Term Cataract Surgery Fellowship Programmes</a></li><li><a href="comprehensive-ophthalmology.html">Comprehensive Ophthalmology</a></li></ul></li><li class="has-sub"><a href="#">International Applicants <i class="fa fa-angle-right" style="float: right; margin-top: 4px;"></i></a><ul class="sub-menu sub-sub"><li><a href="short-term-phaco-fellowship.html">Short Term Phaco Fellowship</a></li></ul></li><li><a href="publications.html">Publications</a></li></ul></li><li><a href="facilities.html">Facilities</a></li><li><a href="faq.html">FAQ</a></li><li class="active"><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav><div class="nav-right-actions"><button class="search-trigger" onclick="toggleSearch()"><i class="fas fa-search"></i></button><button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button></div></div></div></header>';
+document.getElementById('hdr').innerHTML=h;
+var mt=document.getElementById('menuToggle');var sn=document.getElementById('site-navigation');
+if(mt&&sn){mt.addEventListener('click',function(){sn.classList.toggle('nav-open');mt.classList.toggle('open');});}
+</script>
+
+<!-- INNER BANNER -->
+<div class="inner-banner">
+  <div class="sec-container">
+    <h1>Our Gallery</h1>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep"><i class="fa fa-angle-right"></i></span>
+      <span class="current">Gallery</span>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY CONTENT SECTION -->
+<section class="gallery-content-section">
+  
+  <div class="gallery-tabs">
+    <button class="gallery-tab-btn active" onclick="filterGallery('all', this)">All</button>
+    <button class="gallery-tab-btn" onclick="filterGallery('bidar', this)">Bidar</button>
+    <button class="gallery-tab-btn" onclick="filterGallery('basavakalyan', this)">Basavakalyan</button>
+    <button class="gallery-tab-btn" onclick="filterGallery('zaheerabad', this)">Zaheerabad</button>
+  </div>
+
+  <div class="gallery-grid">
+    
+    <!-- Item 1: Bidar (Building) -->
+    <div class="gallery-item" data-category="bidar" onclick="openLightbox('images/Gallery/Building2.jpg')">
+      <img src="images/Gallery/Building2.jpg" alt="Megur Eye Care Bidar Branch Facade" loading="lazy">
+      <div class="gallery-overlay">
+        <div class="gallery-icon-btn"><i class="fa fa-search"></i></div>
+      </div>
+    </div>
+
+    <!-- Item 2: Bidar (Interiors) -->
+    <div class="gallery-item" data-category="bidar" onclick="openLightbox('images/Gallery/IMG_7352-scaled.jpg')">
+      <img src="images/Gallery/IMG_7352-scaled.jpg" alt="Clinical Consultation Area - Bidar" loading="lazy">
+      <div class="gallery-overlay">
+        <div class="gallery-icon-btn"><i class="fa fa-search"></i></div>
+      </div>
+    </div>
+
+    <!-- Item 3: Bidar (Modular OT) -->
+    <div class="gallery-item" data-category="bidar" onclick="openLightbox('images/Gallery/Modular-OT-scaled.jpg')">
+      <img src="images/Gallery/Modular-OT-scaled.jpg" alt="State-of-the-art Modular Operating Theatre - Bidar" loading="lazy">
+      <div class="gallery-overlay">
+        <div class="gallery-icon-btn"><i class="fa fa-search"></i></div>
+      </div>
+    </div>
+
+    <!-- Item 4: Bidar (Equipment) -->
+    <div class="gallery-item" data-category="bidar" onclick="openLightbox('images/Gallery/IMG_9923-scaled.jpg')">
+      <img src="images/Gallery/IMG_9923-scaled.jpg" alt="Advanced Diagnostic Equipment - Bidar" loading="lazy">
+      <div class="gallery-overlay">
+        <div class="gallery-icon-btn"><i class="fa fa-search"></i></div>
+      </div>
+    </div>
+
+    <!-- Item 5: Basavakalyan -->
+    <div class="gallery-item" data-category="basavakalyan" onclick="openLightbox('images/Gallery/BSK-Hospital-2.jpg')">
+      <img src="images/Gallery/BSK-Hospital-2.jpg" alt="Megur Eye Care Centre - Basavakalyan Branch" loading="lazy">
+      <div class="gallery-overlay">
+        <div class="gallery-icon-btn"><i class="fa fa-search"></i></div>
+      </div>
+    </div>
+
+    <!-- Item 6: Zaheerabad -->
+    <div class="gallery-item" data-category="zaheerabad" onclick="openLightbox('images/Gallery/ZHB-building-2.jpg')">
+      <img src="images/Gallery/ZHB-building-2.jpg" alt="Megur Eye Care Centre - Zaheerabad Branch" loading="lazy">
+      <div class="gallery-overlay">
+        <div class="gallery-icon-btn"><i class="fa fa-search"></i></div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LIGHTBOX MODAL -->
+<div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+  <button class="lightbox-nav lightbox-prev" onclick="prevImage(event)"><i class="fa fa-chevron-left"></i></button>
+  <div class="lightbox-content">
+    <img src="" id="lightboxImg" alt="Popup Zoom Preview" onclick="event.stopPropagation()">
+  </div>
+  <button class="lightbox-nav lightbox-next" onclick="nextImage(event)"><i class="fa fa-chevron-right"></i></button>
+</div>
+
+<!-- FOOTER -->
+<div id="ftr"></div>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/918884484200" class="wa-fab" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button class="btt-btn" id="bttBtn"><i class="fa fa-angle-up"></i></button>
+
+<script>
+document.getElementById('ftr').innerHTML='<footer class="site-footer"> <div class="footer-top"> <div class="sec-container footer-grid"> <div class="fw col-info"> <img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" class="footer-logo" onerror="this.style.display=\'none\'"> <div class="footer-quick-links-section"> <h3>Quick Links</h3> <ul class="footer-quick-links-list"> <li><a href="career.html">Career</a></li> <li><span class="footer-static-text">Blog</span></li> <li><a href="video.html">Videos</a></li> <li><a href="testimonials.html">Testimonials</a></li> </ul> </div> <div class="helpline-wrapper"> <a href="tel:08482419161" class="mobile-only-link"><img src="images/Home/helpline umber.png" alt="Helpline Number 08482-419161" class="helpline-img"></a> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">MAIN BRANCH</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Behind akkamahadevi college, Bidar 585401 Karnataka, Mon. to Sat - 10:00 am to 3:00 pm, 4:00 pm to 8:00 pm, Sunday -10:00 am to 1:00 pm.</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>9483442703, 8884484200</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">PERIPHERAL CENTER</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Megur Eye Care Centre Tripurant Road, Basavakalyan 585327 Dist: Bidar KARNATAKA, Wed & Thur. 10:00 am. to 6:00 pm, Sunday - 10:00 am to 2:00 pm</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>9483442714, 8884484201</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">PERIPHERAL CENTER</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Megur Eye Care Centre Behind anurag theater, Zaheerabad 502 220 TELANGANA, Mon. to Sat -10:00 am. to 6:00 pm.</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>8884484202, 8884484224</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> </div> </div> <div class="footer-bottom"> <div class="sec-container"> <p>&copy; Copyright Megur Eye Care 2017. All Right Reserved. Designed and Developed by <a href="https://hiideals.com/" target="_blank">Hiideals</a></p> </div> </div> </footer>';
+
+var btn=document.getElementById('bttBtn');
+window.addEventListener('scroll',function(){btn.style.display=window.scrollY>300?'flex':'none';});
+btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+function toggleSearch(){var ex=document.querySelector('.search-overlay-div');if(ex){ex.remove();return;}var d=document.createElement('div');d.className='search-overlay-div';d.style.cssText='position:fixed;inset:0;background:rgba(41,22,111,.93);z-index:9999;display:flex;align-items:center;justify-content:center;';d.innerHTML='<div style="width:90%;max-width:560px;position:relative;"><input type="text" placeholder="Search…" autofocus style="width:100%;padding:18px 56px 18px 20px;font-size:22px;border:none;border-radius:4px;"><button onclick="this.closest(\'.search-overlay-div\').remove()" style="position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:30px;background:none;border:none;cursor:pointer;color:#666;">&times;</button></div>';d.addEventListener('click',function(e){if(e.target===d)d.remove();});document.body.appendChild(d);d.querySelector('input').focus();}
+
+// GALLERY FILTER & LIGHTBOX SCRIPT
+var activeCategory = 'all';
+var currentImageIndex = 0;
+var filteredImages = [];
+
+function filterGallery(category, btn) {
+  activeCategory = category;
+  
+  document.querySelectorAll('.gallery-tab-btn').forEach(function(el) {
+    el.classList.remove('active');
+  });
+  btn.classList.add('active');
+
+  var items = document.querySelectorAll('.gallery-item');
+  items.forEach(function(item) {
+    if (category === 'all' || item.getAttribute('data-category') === category) {
+      item.classList.remove('hide');
+    } else {
+      item.classList.add('hide');
+    }
+  });
+
+  updateFilteredImages();
+}
+
+function updateFilteredImages() {
+  filteredImages = [];
+  document.querySelectorAll('.gallery-item').forEach(function(item) {
+    if (!item.classList.contains('hide')) {
+      filteredImages.push(item.querySelector('img').getAttribute('src'));
+    }
+  });
+}
+
+function openLightbox(imgSrc) {
+  updateFilteredImages();
+  currentImageIndex = filteredImages.indexOf(imgSrc);
+  
+  var modal = document.getElementById('lightboxModal');
+  var modalImg = document.getElementById('lightboxImg');
+  
+  modalImg.setAttribute('src', imgSrc);
+  modal.classList.add('active');
+}
+
+function closeLightbox() {
+  var modal = document.getElementById('lightboxModal');
+  modal.classList.remove('active');
+}
+
+function prevImage(event) {
+  if (event) event.stopPropagation();
+  if (filteredImages.length <= 1) return;
+  currentImageIndex = (currentImageIndex - 1 + filteredImages.length) % filteredImages.length;
+  document.getElementById('lightboxImg').setAttribute('src', filteredImages[currentImageIndex]);
+}
+
+function nextImage(event) {
+  if (event) event.stopPropagation();
+  if (filteredImages.length <= 1) return;
+  currentImageIndex = (currentImageIndex + 1) % filteredImages.length;
+  document.getElementById('lightboxImg').setAttribute('src', filteredImages[currentImageIndex]);
+}
+
+document.addEventListener('keydown', function(e) {
+  var modal = document.getElementById('lightboxModal');
+  if (modal && modal.classList.contains('active')) {
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') prevImage();
+    if (e.key === 'ArrowRight') nextImage();
+  }
+});
+</script>
+</body>
+</html>

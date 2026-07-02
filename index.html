@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Megur Eye Care Centre – Vision For All</title>
+  <meta name="description" content="Megur Eye Care Centre provides quality eye care services in Bidar, Karnataka.">
+  <link rel="icon" href="images/Megurelogo3.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════
+     HEADER
+══════════════════════════════════════════════════ -->
+<header class="site-header-wrap">
+  <!-- TOP BAR -->
+  <div class="header-top-bar">
+    <div class="hdr-container">
+      <div class="hdr-row">
+        <div class="site-branding">
+          <a href="index.html"><img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" height="49" onerror="this.style.display='none';this.parentNode.innerHTML='<span class=logo-text>Megur Eye Care Centre</span>'"></a>
+        </div>
+        <ul class="contact-layout3-mid">
+          <li>
+            <div class="contact-item-inner">
+              <i class="fas fa-phone"></i>
+              <div>
+                <div class="ci-label">any question:</div>
+                <div class="ci-value">8884484200, 9483442703</div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="contact-item-inner">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <div class="ci-label">Address</div>
+                <div class="ci-value">Bidar - Basvakalyan - Zahirabad</div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="contact-item-inner">
+              <i class="far fa-clock"></i>
+              <div>
+                <div class="ci-label">Mon - Fri:</div>
+                <div class="ci-value">10.00am - 08.00pm</div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <a href="appointment.html" class="btn-appt-hdr">Appointment <i class="fa fa-angle-right"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAV -->
+  <div class="main-nav-bar">
+    <div class="hdr-container nav-container">
+      <div class="mobile-brand">
+        <a href="index.html"><img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" height="40" onerror="this.style.display='none'"></a>
+      </div>
+      <nav id="site-navigation">
+        <ul class="main-menu">
+          <li class="active"><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li class="has-sub">
+            <a href="#">Education</a>
+            <ul class="sub-menu">
+              <li class="has-sub">
+                <a href="#">Fellowship program <i class="fa fa-angle-right" style="float: right; margin-top: 4px;"></i></a>
+                <ul class="sub-menu sub-sub">
+                  <li><a href="short-term-phaco-fellowship-programmes.html">Short Term Phaco Fellowship Programmes</a></li>
+                  <li><a href="long-term-fellowship-programmes.html">Long Term Cataract Surgery Fellowship Programmes</a></li>
+                  <li><a href="comprehensive-ophthalmology.html">Comprehensive Ophthalmology</a></li>
+                </ul>
+              </li>
+              <li class="has-sub">
+                <a href="#">International Applicants <i class="fa fa-angle-right" style="float: right; margin-top: 4px;"></i></a>
+                <ul class="sub-menu sub-sub">
+                  <li><a href="short-term-phaco-fellowship.html">Short Term Phaco Fellowship</a></li>
+                </ul>
+              </li>
+              <li><a href="publications.html">Publications</a></li>
+            </ul>
+          </li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-right-actions">
+        <button class="search-trigger" onclick="toggleSearch()" aria-label="Search"><i class="fas fa-search"></i></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════════
+     HERO SLIDER
+══════════════════════════════════════════════════ -->
+<section class="hero-slider-section">
+  <div class="slider-wrapper">
+    <div class="slider-track" id="sliderTrack">
+      <div class="slide" style="background-image:url('images/slider1.png')">
+        <div class="slide-overlay">
+          <h1 class="slide-title">Megur Eye Care Centre<br>Vision For All</h1>
+          <p class="slide-sub">Your Good Vision is Our Mission</p>
+          <img src="images/nabh-logo.png" alt="NABH" class="slide-nabh" onerror="this.style.display='none'">
+        </div>
+      </div>
+      <div class="slide" style="background-image:url('images/slider2.png')">
+        <div class="slide-overlay">
+          <h1 class="slide-title">Megur Eye Care Centre<br>Vision For All</h1>
+          <p class="slide-sub">Your Good Vision is Our Mission</p>
+          <img src="images/nabh-logo.png" alt="NABH" class="slide-nabh" onerror="this.style.display='none'">
+        </div>
+      </div>
+      <div class="slide" style="background-image:url('images/slider3.png')">
+        <div class="slide-overlay">
+          <h1 class="slide-title">Megur Eye Care Centre<br>Vision For All</h1>
+          <p class="slide-sub">Your Good Vision is Our Mission</p>
+          <img src="images/nabh-logo.png" alt="NABH" class="slide-nabh" onerror="this.style.display='none'">
+        </div>
+      </div>
+      <div class="slide" style="background-image:url('images/slider4.png')">
+        <div class="slide-overlay">
+          <h1 class="slide-title">Megur Eye Care Centre<br>Vision For All</h1>
+          <p class="slide-sub">Your Good Vision is Our Mission</p>
+          <img src="images/nabh-logo.png" alt="NABH" class="slide-nabh" onerror="this.style.display='none'">
+        </div>
+      </div>
+    </div>
+    <button class="slider-btn slider-prev" id="sliderPrev"><i class="fa fa-angle-left"></i></button>
+    <button class="slider-btn slider-next" id="sliderNext"><i class="fa fa-angle-right"></i></button>
+    <div class="slider-dots" id="sliderDots">
+      <button class="sdot active"></button>
+      <button class="sdot"></button>
+      <button class="sdot"></button>
+      <button class="sdot"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     ONLINE APPOINTMENT BAR + OPENING HOURS
+══════════════════════════════════════════════════ -->
+<section class="appt-bar-section">
+  <div class="hdr-container appt-bar-inner">
+    <!-- Appointment Form Box -->
+    <div class="appt-box-blue">
+      <div class="appt-box-header">
+        <h2>Online Appointment</h2>
+        <i class="far fa-calendar"></i>
+      </div>
+      <form class="appt-inline-form" onsubmit="return false;">
+        <div class="appt-form-grid">
+          <input type="text" placeholder="Name" class="aif">
+          <input type="number" placeholder="Phone" class="aif">
+          <select class="aif">
+            <option>Select Service</option>
+            <option>Comprehensive Eye Care</option>
+            <option>Cataract Lens Surgery Servies</option>
+            <option>Glaucoma Services</option>
+            <option>Retina Eye Care Services</option>
+            <option>Uvea Care</option>
+            <option>Diabetic Eye Care</option>
+            <option>Contact Lens</option>
+            <option>Pharmacy</option>
+            <option>Dry Eyes Treatment</option>
+          </select>
+          <select class="aif">
+            <option>Select doctor</option>
+            <option>Dr. Umesh Megur</option>
+            <option>Dr. Deepak Megur</option>
+            <option>Dr. Bharati Megur</option>
+            <option>Dr P. Sangeetha</option>
+            <option>Dr Basavashree Chimkode</option>
+          </select>
+          <input type="date" class="aif">
+          <select class="aif">
+            <option>Choose time by Day</option>
+            <option>Any Time</option>
+            <option>Morning</option>
+            <option>After Noon</option>
+            <option>Evening</option>
+          </select>
+          <button type="submit" class="aif-btn">Make an Appointment <i class="fas fa-angle-right"></i></button>
+        </div>
+      </form>
+    </div>
+    <!-- Opening Hours Box -->
+    <div class="opening-hrs-box">
+      <span class="oh-sub">We Are For You</span>
+      <h2 class="oh-title">Opening Hours</h2>
+      <i class="far fa-clock oh-icon"></i>
+      <ul class="oh-list">
+        <li><span>Mon- Sat :</span><span>10:00am - 03:00pm</span></li>
+        <li><span>Mon- Sat :</span><span>04:00pm - 08:00pm</span></li>
+        <li><span>Sunday :</span><span>10:00am - 01:00pm</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     ABOUT / WELCOME
+══════════════════════════════════════════════════ -->
+<section class="about-section">
+  <div class="about-grid">
+    <div class="about-img-col">
+      <img src="images/about1.png" alt="About Megur Eye Care Centre" onerror="this.style.background='#eee';this.alt='About Image'">
+    </div>
+    <div class="about-text-col">
+      <h1 class="about-main-title">Welcome To <span>Megur Eye Care</span> <br>Centre Hospital</h1>
+      <p class="about-subtitle">Megur Eye Care Centre has come in to existence in 1980 with intention of providing quality eye care to patients in backward district of Bidar in Karnataka State.</p>
+      <p>Dr Umesh Megur, chief of the hospital, who was in Government job resigned and started this set up. The Hospital made a humble beginning in a rented building consultation and surgical services with just 3 beds.</p>
+      <p>It was time of refraction with listers bulb and Intra Capsular Cataract Extraction. In 1992, the hospital was shifted to it's own small building of 800 Sft Consultation area and 10 beds. The services offered were kept up to date and IOL surgery was started in 1990.</p>
+      <div class="about-sig">
+        <img src="images/Home/signature_umesh-300x89.png" alt="Signature" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     SERVICES / DEPARTMENTS
+══════════════════════════════════════════════════ -->
+<section class="services-section">
+  <div class="sec-container">
+    <div class="sec-heading">
+      <p class="sec-sub">OUR EYE SERVICES</p>
+      <h2 class="sec-title">SERVICES</h2>
+    </div>
+    <!-- Tab Nav -->
+    <div class="dept-tab-nav" id="deptNav">
+      <div class="dtn-item active" data-tab="0"><img src="images/icons/eye-p.png" alt="" onerror="this.style.display='none'"> Comprehensive Eye Care</div>
+      <div class="dtn-item" data-tab="1"><img src="images/icons/eye-p.png" alt="" onerror="this.style.display='none'"> Cataract Lens Surgery Servies</div>
+      <div class="dtn-item" data-tab="2"><img src="images/icons/stethoscope.png" alt="" onerror="this.style.display='none'"> Glaucoma Services</div>
+      <div class="dtn-item" data-tab="3"><img src="images/icons/stethoscope.png" alt="" onerror="this.style.display='none'"> Retina Eye Care Services</div>
+      <div class="dtn-item" data-tab="4"><img src="images/icons/eye-p.png" alt="" onerror="this.style.display='none'"> Uvea</div>
+      <div class="dtn-item" data-tab="5"><img src="images/icons/stethoscope.png" alt="" onerror="this.style.display='none'"> Diabetic Eye Care</div>
+      <div class="dtn-item" data-tab="6"><img src="images/icons/eye-p.png" alt="" onerror="this.style.display='none'"> Contact Lens</div>
+      <div class="dtn-item" data-tab="7"><img src="images/icons/eye-p.png" alt="" onerror="this.style.display='none'"> Pharmacy</div>
+      <div class="dtn-item" data-tab="8"><img src="images/icons/eye-p.png" alt="" onerror="this.style.display='none'"> DRY EYES TREATMENT</div>
+    </div>
+    <!-- Tab Content -->
+    <div class="dept-tab-content" id="deptContent">
+      <div class="dtc-pane active" data-pane="0">
+        <div class="dtc-img"><img src="images/services/comprehensive-eye-care.png" alt="Comprehensive Eye Care" onerror="this.style.background='#dde';this.alt='Service Image'"></div>
+        <div class="dtc-body">
+          <h2>Comprehensive Eye Care</h2>
+          <p>Periodic eye and vision examinations are an important part of preventive health care. Many eye and vision problems have no obvious signs or symptoms, so you might not know a problem exists. Early diagnosis and treatment of eye and vision…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>4</span></div></div>
+          <a href="departments/comprehensive-eye-care.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+      <div class="dtc-pane" data-pane="1">
+        <div class="dtc-img"><img src="images/services/cataract-surgery.png" alt="Cataract" onerror="this.style.background='#dde'"></div>
+        <div class="dtc-body">
+          <h2>Cataract Lens Surgery Servies</h2>
+          <p>In cataract surgery, the lens inside your eye that has become cloudy is removed and replaced with an artificial lens (called an intraocular lens, or IOL) to restore clear vision. The procedure typically is performed on an outpatient basis and does…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>2</span></div></div>
+          <a href="departments/cataract-lens-surgery.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+      <div class="dtc-pane" data-pane="2">
+        <div class="dtc-img"><img src="images/services/glaucoma-services.png" alt="Glaucoma" onerror="this.style.background='#dde'"></div>
+        <div class="dtc-body">
+          <h2>Glaucoma Services</h2>
+          <p>Glaucoma is a group of eye diseases that can lead to blindness by damaging the optic nerve. The eye continuously produces a fluid, called the aqueous, that must drain from the eye to maintain healthy eye pressure. You can learn…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>2</span></div></div>
+          <a href="departments/glaucoma-services.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+      <div class="dtc-pane" data-pane="3">
+        <div class="dtc-img"><img src="images/services/retina-eye-care.png" alt="Retina" onerror="this.style.background='#dde'"></div>
+        <div class="dtc-body">
+          <h2>Retina Eye Care Services</h2>
+          <p>A contact lens, or simply contact, is a thin lens placed directly on the surface of the eye. Contact lenses are considered medical devices and can be worn to correct vision, or for cosmetic or therapeutic reasons. In 2004, it was estimated that 125 million people worldwide use contact…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>2</span></div></div>
+          <a href="departments/retina-eye-care.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+      <div class="dtc-pane" data-pane="4">
+        <div class="dtc-img"><img src="images/services/uvea.png" alt="Uvea" onerror="this.style.background='#dde'"></div>
+        <div class="dtc-body">
+          <h2>Uvea</h2>
+          <p>The uvea is the vascular middle layer of the eye. It is traditionally divided into three areas, from front to back. The prime functions of the uveal tract as a unit are: Nutrition and gas exchange: uveal vessels directly…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>2</span></div></div>
+          <a href="departments/uvea.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+      <div class="dtc-pane" data-pane="5">
+        <div class="dtc-img"><img src="images/services/diabetic-eye-care.png" alt="Diabetic" onerror="this.style.background='#dde'"></div>
+        <div class="dtc-body">
+          <h2>Diabetic Eye Care</h2>
+          <p>Diabetic retinopathy often has no early warning signs. Even macular edema, which can cause rapid vision loss, may not have any warning signs for some time. In general, however, a person with macular edema is likely to have blurred vision, making…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>2</span></div></div>
+          <a href="departments/diabetic-eye-care.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+      <div class="dtc-pane" data-pane="6">
+        <div class="dtc-img"><img src="images/services/contact-lens.png" alt="Contact Lens" onerror="this.style.background='#dde'"></div>
+        <div class="dtc-body">
+          <h2>Contact Lens</h2>
+          <p>A contact lens, or simply contact, is a thin lens placed directly on the surface of the eye. Contact lenses are considered medical devices and can be worn to correct vision, or for cosmetic or therapeutic reasons. In 2004, it was estimated that 125 million people worldwide use contact…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>2</span></div></div>
+          <a href="departments/contact-lens.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+      <div class="dtc-pane" data-pane="7">
+        <div class="dtc-img"><img src="images/services/pharmacy.png" alt="Pharmacy" onerror="this.style.background='#dde'"></div>
+        <div class="dtc-body">
+          <h2>Pharmacy</h2>
+          <p>This pharmacist sample job description can assist in your creating a job application that will attract job candidates who are qualified for the job. Feel free to revise this job description to meet your specific job duties and job requirements.…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>2</span></div></div>
+          <a href="departments/pharmacy.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+      <div class="dtc-pane" data-pane="8">
+        <div class="dtc-img"><img src="images/services/dry-eyes-treatment.png" alt="Dry Eyes" onerror="this.style.background='#dde'"></div>
+        <div class="dtc-body">
+          <h2>DRY EYES TREATMENT</h2>
+          <p>Donec at semper turpis, et commodo quam. Duis eget ex eget mi aliquam lobortis sit amet vitae erat. Pellentesque in enim eleifend, ultricies massa id, sagittis massa. Sed nec mi in mi ultricies rutrum. Sed at mi neque. Pellentesque elementum,…</p>
+          <div class="dtc-meta"><i class="fas fa-users"></i><div><h3>Doctors</h3><span>2</span></div></div>
+          <a href="departments/dry-eyes-treatment.html" class="dtc-btn">Detail <i class="fa fa-angle-double-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     WHY CHOOSE US
+══════════════════════════════════════════════════ -->
+<section class="why-section">
+  <div class="sec-container why-grid">
+    <!-- Left -->
+    <div class="why-left">
+      <span class="why-tag">WHY CHOOSE US</span>
+      <h2 class="why-h2">We're Setting the New <br>Standards in Medical Sector</h2>
+      <div class="feature-row">
+        <div class="feat-icon"><i class="fa fa-stethoscope"></i></div>
+        <div class="feat-body">
+          <h3>Modern Technology</h3>
+          <p>Equipped with the cutting edge technology in Cataract Surgery and the best in diagnostic facilities in Glaucoma and Retina.</p>
+        </div>
+      </div>
+      <div class="feature-row">
+        <div class="feat-icon"><i class="fa fa-user-md"></i></div>
+        <div class="feat-body">
+          <h3>Certified Doctors</h3>
+          <p>Assured Patient Satisfaction Provoke track record of decades of excellence in eye care services</p>
+        </div>
+      </div>
+      <div class="feature-row">
+        <div class="feat-icon"><i class="fa fa-trophy"></i></div>
+        <div class="feat-body">
+          <h3>Success Of Treatment</h3>
+          <p>Highly experienced and skill surgeons.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Right: Appointment Form -->
+    <div class="why-right">
+      <div class="appt-white-box">
+        <h3 class="awb-title">Make An Appointment</h3>
+        <form class="awb-form" onsubmit="return false;">
+          <select class="awb-ctrl">
+            <option>Select Service</option>
+            <option>Comprehensive Eye Care</option>
+            <option>Cataract Lens Surgery Servies</option>
+            <option>Glaucoma Services</option>
+            <option>Retina Eye Care Services</option>
+            <option>Uvea Care</option>
+            <option>Diabetic Eye Care</option>
+            <option>Contact Lens</option>
+            <option>Pharmacy</option>
+            <option>Dry Eyes Treatment</option>
+          </select>
+          <select class="awb-ctrl">
+            <option>Select doctor</option>
+            <option>Dr. Umesh Megur</option>
+            <option>Dr. Deepak Megur</option>
+            <option>Dr. Bharati Megur</option>
+            <option>Dr P. Sangeetha</option>
+            <option>Dr Basavashree Chimkode</option>
+          </select>
+          <input type="text" class="awb-ctrl" placeholder="Patient Name*">
+          <div class="awb-row2">
+            <input type="number" class="awb-ctrl" placeholder="Age*">
+            <input type="number" class="awb-ctrl" placeholder="Phone *">
+          </div>
+          <div class="awb-row2">
+            <input type="text" class="awb-ctrl" placeholder="Place *">
+            <input type="email" class="awb-ctrl" placeholder="E-mail">
+          </div>
+          <input type="date" class="awb-ctrl">
+          <select class="awb-ctrl">
+            <option>Choose time by Day</option>
+            <option>Any Time</option>
+            <option>Morning</option>
+            <option>After Noon</option>
+            <option>Evening</option>
+          </select>
+          <textarea class="awb-ctrl" rows="3" placeholder="Type Appointment Note"></textarea>
+          <button type="submit" class="awb-btn">Make an Appointment</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     DOCTORS
+══════════════════════════════════════════════════ -->
+<section class="doctors-section">
+  <div class="sec-container">
+    <div class="sec-heading">
+      <p class="sec-sub">Meet our team</p>
+      <h2 class="sec-title">Specialist Doctors</h2>
+    </div>
+    <div class="doctors-carousel">
+      <div class="doctors-track" id="docTrack">
+        <div class="doc-card">
+          <div class="doc-img-wrap">
+            <img src="images/Home/umesh-services.png" alt="Dr. Umesh Megur" onerror="this.src='images/doctor-placeholder.png';this.onerror=null;">
+            <div class="doc-overlay"><a href="doctors/dr-umesh-megur.html"><i class="fas fa-plus"></i></a></div>
+          </div>
+          <div class="doc-info">
+            <a href="doctors/dr-umesh-megur.html" class="doc-name">Dr. Umesh Megur</a>
+            <p class="doc-spec">General &amp; Community Ophthalmology</p>
+          </div>
+          <div class="doc-socials">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="doc-card">
+          <div class="doc-img-wrap">
+            <img src="images/Home/Dr-Deepak-Pic-300x300-removebg-preview.png" alt="Dr. Deepak Megur" onerror="this.src='images/doctor-placeholder.png';this.onerror=null;">
+            <div class="doc-overlay"><a href="doctors/dr-deepak-megur.html"><i class="fas fa-plus"></i></a></div>
+          </div>
+          <div class="doc-info">
+            <a href="doctors/dr-deepak-megur.html" class="doc-name">Dr. Deepak Megur</a>
+            <p class="doc-spec">Cataract &amp; Glaucoma Services</p>
+          </div>
+          <div class="doc-socials">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="doc-card">
+          <div class="doc-img-wrap">
+            <img src="images/Home/Drbhaarthi-removebg-preview.png" alt="Dr. Bharathi Megur" onerror="this.src='images/doctor-placeholder.png';this.onerror=null;">
+            <div class="doc-overlay"><a href="doctors/dr-bharathi-megur.html"><i class="fas fa-plus"></i></a></div>
+          </div>
+          <div class="doc-info">
+            <a href="doctors/dr-bharathi-megur.html" class="doc-name">Dr. Bharathi Megur</a>
+            <p class="doc-spec">Cataract &amp; Vitreo Retinal Services</p>
+          </div>
+          <div class="doc-socials">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="doc-card">
+          <div class="doc-img-wrap">
+            <img src="images/Home/sangeeta.png" alt="Dr. P Sangeetha" onerror="this.src='images/doctor-placeholder.png';this.onerror=null;">
+            <div class="doc-overlay"><a href="doctors/dr-p-sangeetha.html"><i class="fas fa-plus"></i></a></div>
+          </div>
+          <div class="doc-info">
+            <a href="doctors/dr-p-sangeetha.html" class="doc-name">Dr. P Sangeetha</a>
+            <p class="doc-spec">Cornea Services</p>
+          </div>
+          <div class="doc-socials">
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="doc-card">
+          <div class="doc-img-wrap">
+            <img src="images/Home/basavashree.png" alt="Dr. Basavashree Chimkode" onerror="this.src='images/doctor-placeholder.png';this.onerror=null;">
+            <div class="doc-overlay"><a href="doctors/dr-basavashree-chimkode.html"><i class="fas fa-plus"></i></a></div>
+          </div>
+          <div class="doc-info">
+            <a href="doctors/dr-basavashree-chimkode.html" class="doc-name">Dr. Basavashree Chimkode</a>
+            <p class="doc-spec">Glaucoma Services</p>
+          </div>
+          <div class="doc-socials">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="doc-card">
+          <div class="doc-img-wrap">
+            <img src="images/Home/Dr.-Veerbhadrappa-Dhabale-230x230.png" alt="Dr. Veerbhadrappa Dhabale" onerror="this.src='images/doctor-placeholder.png';this.onerror=null;">
+            <div class="doc-overlay"><a href="doctors/dr-veerbhadrappa-dhabale.html"><i class="fas fa-plus"></i></a></div>
+          </div>
+          <div class="doc-info">
+            <a href="doctors/dr-veerbhadrappa-dhabale.html" class="doc-name">Dr. Veerbhadrappa Dhabale</a>
+            <p class="doc-spec">Cataract &amp; Medical Retina</p>
+          </div>
+          <div class="doc-socials">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="doc-nav">
+        <button id="docPrev"><i class="fa fa-angle-left"></i></button>
+        <button id="docNext"><i class="fa fa-angle-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     DOCTOR TIMETABLE
+══════════════════════════════════════════════════ -->
+<section class="timetable-section">
+  <div class="sec-container">
+    <div class="sec-heading">
+      <h2 class="sec-title">Doctors Time Table</h2>
+      <p class="sec-sub">Appointment Schdules</p>
+    </div>
+    <div class="tt-scroll">
+      <table class="tt-table">
+        <thead>
+          <tr>
+            <th class="tt-first">Time Table</th>
+            <th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th class="tt-time">10:00am</th>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 1:00pm</span><span class="sc-name">Dr. Umesh Megur</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 1:00pm</span><span class="sc-name">Dr. Umesh Megur</span></div>
+              <div class="sched-card"><p class="sc-dept">Pharmacy</p><span class="sc-time">10:00am - 2:00pm</span><span class="sc-name">Dr. Veerbhadrappa Dhabale</span></div>
+              <div class="sched-card"><p class="sc-dept">Pharmacy</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. Basavashree Chimkode</span></div>
+              <div class="sched-card"><p class="sc-dept">Pharmacy</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. P Sangeetha</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 1:00pm</span><span class="sc-name">Dr. Umesh Megur</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 2:00pm</span><span class="sc-name">Dr. Veerbhadrappa Dhabale</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. Basavashree Chimkode</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. P Sangeetha</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 1:00pm</span><span class="sc-name">Dr. Umesh Megur</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 2:00pm</span><span class="sc-name">Dr. Veerbhadrappa Dhabale</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. Basavashree Chimkode</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. P Sangeetha</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 1:00pm</span><span class="sc-name">Dr. Umesh Megur</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 2:00pm</span><span class="sc-name">Dr. Veerbhadrappa Dhabale</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. Basavashree Chimkode</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. P Sangeetha</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 1:00pm</span><span class="sc-name">Dr. Umesh Megur</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 2:00pm</span><span class="sc-name">Dr. Veerbhadrappa Dhabale</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. Basavashree Chimkode</span></div>
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 6:00pm</span><span class="sc-name">Dr. P Sangeetha</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">10:00am - 12:30pm</span><span class="sc-name">Dr. Deepak Megur</span></div>
+            </td>
+          </tr>
+          <tr>
+            <th class="tt-time">10:30am</th>
+            <td></td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Glaucoma Services</p><span class="sc-time">10:30am - 3:00pm</span><span class="sc-name">Dr. Deepak Megur</span></div>
+            </td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="tt-time">11:00am</th>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">11:00am - 2:30pm</span><span class="sc-name">Dr. Bharathi Megur</span></div>
+            </td>
+            <td></td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Uvea</p><span class="sc-time">11:00am - 3:00pm</span><span class="sc-name">Dr. Bharathi Megur</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">11:00am - 3:00pm</span><span class="sc-name">Dr. Bharathi Megur</span></div>
+            </td>
+            <td></td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">11:00am - 3:00pm</span><span class="sc-name">Dr. Bharathi Megur</span></div>
+            </td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="tt-time">4:30pm</th>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Pharmacy</p><span class="sc-time">4:30pm - 7:30pm</span><span class="sc-name">Dr. Bharathi Megur</span></div>
+            </td>
+            <td></td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">4:30pm - 7:30pm</span><span class="sc-name">Dr. Bharathi Megur</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">4:30pm - 7:30pm</span><span class="sc-name">Dr. Bharathi Megur</span></div>
+            </td>
+            <td></td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">4:30pm - 7:30pm</span><span class="sc-name">Dr. Bharathi Megur</span></div>
+            </td>
+            <td></td>
+          </tr>
+          <tr>
+            <th class="tt-time">6:00pm</th>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Glaucoma Services</p><span class="sc-time">6:00pm - 8:00pm</span><span class="sc-name">Dr. Deepak Megur</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Glaucoma Services</p><span class="sc-time">6:00pm - 8:00pm</span><span class="sc-name">Dr. Deepak Megur</span></div>
+            </td>
+            <td></td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">6:00pm - 8:00pm</span><span class="sc-name">Dr. Deepak Megur</span></div>
+            </td>
+            <td class="has-data">
+              <div class="sched-card"><p class="sc-dept">Cataract Lens Surgery Servies</p><span class="sc-time">6:00pm - 8:00pm</span><span class="sc-name">Dr. Deepak Megur</span></div>
+            </td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     CHARITY DIVISION
+══════════════════════════════════════════════════ -->
+<section class="charity-section">
+  <div class="sec-container">
+    <div class="charity-content">
+      <div class="sec-heading">
+        <h2 class="sec-title" style="color:#fff;">CHARITY DIVISION</h2>
+        <p class="sec-sub" style="color:#fff;">Drushti Foundation</p>
+      </div>
+      <p>Drushti Foundation, our Community Service Division Through this division we conduct free eye camps periodically and conduct free of cost cataract surgeries. We also conduct free eye checkup camps for diabetic patients on November 14, the World Diabetic Day. We also conduct free Glaucoma Detection Camp in March to commemorate with World Glaucoma Day.</p>
+      <p style="margin-top:12px;font-weight:700;">President: Dr. Umesh Megur</p>
+      <p>Drushti Foundation,<br>Behind Akkamahadevi College, Bidar 585401</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     INSURANCE / TPA
+══════════════════════════════════════════════════ -->
+<section class="insurance-section">
+  <div class="sec-container">
+    <div class="sec-heading">
+      <h2 class="sec-title">Insurance/ TPA's Empanelment List</h2>
+      <p class="sec-sub">Third Party Administrators (TPAs) having tie-ups with MECC for cashless facilities ( Surgical Procedure only)</p>
+    </div>
+    <div class="ins-logos">
+      <img src="images/insurance/aditya.png" alt="Aditya Birla" onerror="this.style.display='none'">
+      <img src="images/insurance/bajaj.png" alt="Bajaj" onerror="this.style.display='none'">
+      <img src="images/insurance/cigna.png" alt="Cigna" onerror="this.style.display='none'">
+      <img src="images/insurance/ericson.png" alt="Ericson" onerror="this.style.display='none'">
+      <img src="images/insurance/family-health.png" alt="Family Health Plan" onerror="this.style.display='none'">
+      <img src="images/insurance/fhpl.png" alt="FHPL" onerror="this.style.display='none'">
+      <img src="images/insurance/future.png" alt="Future" onerror="this.style.display='none'">
+      <img src="images/insurance/icici.png" alt="ICICI" onerror="this.style.display='none'">
+      <img src="images/insurance/medi-assist.png" alt="Medi Assist" onerror="this.style.display='none'">
+      <img src="images/insurance/new-india-assu.png" alt="New India" onerror="this.style.display='none'">
+      <img src="images/insurance/paramount.png" alt="Paramount" onerror="this.style.display='none'">
+      <img src="images/insurance/reliance-general.png" alt="Reliance" onerror="this.style.display='none'">
+      <img src="images/insurance/religare.png" alt="Religare" onerror="this.style.display='none'">
+      <img src="images/insurance/star.png" alt="Star Health" onerror="this.style.display='none'">
+      <img src="images/insurance/universal.png" alt="Universal Sompo" onerror="this.style.display='none'">
+      <img src="images/insurance/vidal-health.png" alt="Vidal Health" onerror="this.style.display='none'">
+      <img src="images/insurance/maxbupa.png" alt="Max Bupa" onerror="this.style.display='none'">
+    </div>
+    <div class="ins-docs">
+      <h2>Mandatory Documents For Insurance Filling</h2>
+      <p>1. Insurance/ TPA card or a copy of the policy</p>
+      <p>2. Any government authorized ID proof of the patient like Aadhar card, Pan Card etc.</p>
+      <p>3. Pan Card of the main policy holder.</p>
+      <p style="margin-top:12px;">Contact Person Details &nbsp;&nbsp; Rakesh : 8884484206 , Manjunath : 8884484204</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     STATS / COUNTERS
+══════════════════════════════════════════════════ -->
+<section class="counters-section">
+  <div class="sec-container">
+    <div class="counters-grid">
+      <div class="counter-card">
+        <div class="counter-icon">
+          <img src="images/Home/c12.png" alt="Years of Experience">
+        </div>
+        <div class="counter-num" data-target="42">0</div>
+        <div class="counter-label">Years of Experience</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-icon">
+          <img src="images/Home/c13.png" alt="Medical Specialist">
+        </div>
+        <div class="counter-num" data-target="7">0</div>
+        <div class="counter-label">Medical Specialist</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-icon">
+          <img src="images/Home/c14.png" alt="Modern Rooms">
+        </div>
+        <div class="counter-num" data-target="25">0</div>
+        <div class="counter-label">Modern Rooms</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-icon">
+          <img src="images/Home/c15.png" alt="Happy Patients">
+        </div>
+        <div class="counter-num" data-target="400000">0</div>
+        <div class="counter-label">Happy Patients</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="sec-container footer-grid">
+      <div class="fw col-info">
+        <img src="images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" class="footer-logo" onerror="this.style.display='none'">
+        <div class="footer-quick-links-section">
+          <h3>Quick Links</h3>
+          <ul class="footer-quick-links-list">
+            <li><a href="career.html">Career</a></li>
+            <li><span class="footer-static-text">Blog</span></li>
+            <li><a href="video.html">Videos</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+          </ul>
+        </div>
+        <div class="helpline-wrapper">
+          <a href="tel:08482419161" class="mobile-only-link"><img src="images/Home/helpline umber.png" alt="Helpline Number 08482-419161" class="helpline-img"></a>
+        </div>
+      </div>
+      <div class="fw col-location">
+        <h3>Our Location</h3>
+        <h4 class="loc-branch-title">MAIN BRANCH</h4>
+        <div class="loc-info-list">
+          <div class="loc-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Behind akkamahadevi college, Bidar 585401 Karnataka, Mon. to Sat - 10:00 am to 3:00 pm, 4:00 pm to 8:00 pm, Sunday -10:00 am to 1:00 pm.</span>
+          </div>
+          <div class="loc-item">
+            <i class="fas fa-phone"></i>
+            <span>9483442703, 8884484200</span>
+          </div>
+          <div class="loc-item">
+            <i class="fas fa-envelope"></i>
+            <span>umegur@rediffmail.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="fw col-location">
+        <h3>Our Location</h3>
+        <h4 class="loc-branch-title">PERIPHERAL CENTER</h4>
+        <div class="loc-info-list">
+          <div class="loc-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Megur Eye Care Centre Tripurant Road, Basavakalyan 585327 Dist: Bidar KARNATAKA, Wed & Thur. 10:00 am. to 6:00 pm, Sunday - 10:00 am to 2:00 pm</span>
+          </div>
+          <div class="loc-item">
+            <i class="fas fa-phone"></i>
+            <span>9483442714, 8884484201</span>
+          </div>
+          <div class="loc-item">
+            <i class="fas fa-envelope"></i>
+            <span>umegur@rediffmail.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="fw col-location">
+        <h3>Our Location</h3>
+        <h4 class="loc-branch-title">PERIPHERAL CENTER</h4>
+        <div class="loc-info-list">
+          <div class="loc-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Megur Eye Care Centre Behind anurag theater, Zaheerabad 502 220 TELANGANA, Mon. to Sat -10:00 am. to 6:00 pm.</span>
+          </div>
+          <div class="loc-item">
+            <i class="fas fa-phone"></i>
+            <span>8884484202, 8884484224</span>
+          </div>
+          <div class="loc-item">
+            <i class="fas fa-envelope"></i>
+            <span>umegur@rediffmail.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="sec-container">
+      <p>&copy; Copyright Megur Eye Care 2017. All Right Reserved. Designed and Developed by <a href="https://hiideals.com/" target="_blank">Hiideals</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/918884484200" class="wa-fab" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<!-- BACK TO TOP -->
+<button class="btt-btn" id="bttBtn" aria-label="Back to top"><i class="fa fa-angle-up"></i></button>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+<script>
+// ── COUNTER ANIMATION ─────────────────────────────────────
+(function() {
+  var counters = document.querySelectorAll('.counter-num');
+  if (!counters.length) return;
+
+  function animateCounter(el) {
+    var target = parseInt(el.getAttribute('data-target'), 10);
+    var duration = 2000;
+    var start = null;
+    function easeOut(t) { return 1 - Math.pow(1 - t, 3); }
+    function step(timestamp) {
+      if (!start) start = timestamp;
+      var elapsed = timestamp - start;
+      var progress = Math.min(elapsed / duration, 1);
+      var value = Math.round(easeOut(progress) * target);
+      el.textContent = value.toLocaleString('en-IN');
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target.toLocaleString('en-IN');
+    }
+    requestAnimationFrame(step);
+  }
+
+  var observed = false;
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting && !observed) {
+        observed = true;
+        counters.forEach(function(c) { animateCounter(c); });
+        observer.disconnect();
+      }
+    });
+  }, { threshold: 0.3 });
+
+  var section = document.querySelector('.counters-section');
+  if (section) observer.observe(section);
+})();
+</script>
+</body>
+</html>

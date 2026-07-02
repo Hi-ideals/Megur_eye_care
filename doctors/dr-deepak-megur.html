@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Deepak Megur – Megur Eye Care Centre</title>
+  <meta name="description" content="Profile of Dr. Deepak Megur, Cataract & Glaucoma Services specialist at Megur Eye Care Centre.">
+  <link rel="icon" href="../images/Megurelogo3.png">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css?v=2">
+  <style>
+    .doctor-profile-container {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+    @media (max-width: 991px) {
+      .doctor-profile-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+    }
+    .doctor-sidebar {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 25px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    .doctor-img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 20px;
+      object-fit: cover;
+      background: #f7f7f7;
+    }
+    .doctor-meta-title {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #29166f;
+      margin-bottom: 5px;
+    }
+    .doctor-meta-sub {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+      font-weight: 500;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 15px;
+    }
+    .doctor-info-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px 0;
+    }
+    .doctor-info-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14.5px;
+      color: #555;
+      margin-bottom: 12px;
+    }
+    .doctor-info-list li i {
+      color: #29166f;
+      width: 20px;
+      text-align: center;
+    }
+    .doctor-socials {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    .doctor-socials a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #f5f5f5;
+      color: #29166f;
+      transition: all 0.3s;
+      text-decoration: none;
+    }
+    .doctor-socials a:hover {
+      background: #29166f;
+      color: #fff;
+    }
+    .emergency-box {
+      background: #29166f;
+      color: #fff;
+      padding: 20px;
+      border-radius: 6px;
+      margin-top: 25px;
+      text-align: center;
+    }
+    .emergency-box h4 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    .emergency-box p {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .doctor-main-content h2 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: #29166f;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #f5f5f5;
+      padding-bottom: 10px;
+    }
+    .doctor-bio-text p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.75;
+      margin-bottom: 15px;
+    }
+    .schedule-section {
+      margin-top: 40px;
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    .schedule-section h3 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #29166f;
+      margin-bottom: 20px;
+    }
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .schedule-table th, .schedule-table td {
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+    .schedule-table th {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #333;
+      background: #fcfcfc;
+    }
+    .schedule-table td {
+      font-size: 14.5px;
+      color: #555;
+    }
+    .book-btn {
+      display: inline-block;
+      padding: 6px 16px;
+      background: #29166f;
+      color: #fff;
+      border-radius: 4px;
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .book-btn:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div id="hdr"></div>
+<script>
+var h='<header class="site-header-wrap"><div class="header-top-bar"><div class="hdr-container"><div class="hdr-row"><div class="site-branding"><a href="../index.html"><img src="../images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" height="49" onerror="this.style.display=\'none\'"></a></div><ul class="contact-layout3-mid"><li><div class="contact-item-inner"><i class="fas fa-phone"></i><div><div class="ci-label">any question:</div><div class="ci-value">8884484200, 9483442703</div></div></div></li><li><div class="contact-item-inner"><i class="fas fa-map-marker-alt"></i><div><div class="ci-label">Address</div><div class="ci-value">Bidar - Basvakalyan - Zahirabad</div></div></div></li><li><div class="contact-item-inner"><i class="far fa-clock"></i><div><div class="ci-label">Mon - Fri:</div><div class="ci-value">10.00am - 08.00pm</div></div></div></li><li><a href="../appointment.html" class="btn-appt-hdr">Appointment <i class="fa fa-angle-right"></i></a></li></ul></div></div></div><div class="main-nav-bar"><div class="hdr-container nav-container"><div class="mobile-brand"><a href="../index.html"><img src="../images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" height="38" onerror="this.style.display=\'none\'"></a></div><nav id="site-navigation"><ul class="main-menu"><li><a href="../index.html">Home</a></li><li><a href="../about.html">About</a></li><li><a href="../services.html">Services</a></li><li class="active"><a href="../doctors.html">Doctors</a></li><li class="has-sub"><a href="#">Education</a><ul class="sub-menu"><li class="has-sub"><a href="#">Fellowship program <i class="fa fa-angle-right" style="float: right; margin-top: 4px;"></i></a><ul class="sub-menu sub-sub"><li><a href="../short-term-phaco-fellowship-programmes.html">Short Term Phaco Fellowship Programmes</a></li><li><a href="../long-term-fellowship-programmes.html">Long Term Cataract Surgery Fellowship Programmes</a></li><li><a href="../comprehensive-ophthalmology.html">Comprehensive Ophthalmology</a></li></ul></li><li class="has-sub"><a href="#">International Applicants <i class="fa fa-angle-right" style="float: right; margin-top: 4px;"></i></a><ul class="sub-menu sub-sub"><li><a href="../short-term-phaco-fellowship.html">Short Term Phaco Fellowship</a></li></ul></li><li><a href="../publications.html">Publications</a></li></ul></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../gallery.html">Gallery</a></li><li><a href="../contact.html">Contact</a></li></ul></nav><div class="nav-right-actions"><button class="search-trigger" onclick="toggleSearch()"><i class="fas fa-search"></i></button><button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button></div></div></div></header>';
+document.getElementById('hdr').innerHTML=h;
+var mt=document.getElementById('menuToggle');
+var sn=document.getElementById('site-navigation');
+if(mt&&sn){mt.addEventListener('click',function(){sn.classList.toggle('nav-open');mt.classList.toggle('open');});}
+</script>
+
+<!-- INNER BANNER -->
+<div class="inner-banner">
+  <div class="sec-container">
+    <h1>Dr. Deepak Megur</h1>
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="sep"><i class="fa fa-angle-right"></i></span>
+      <a href="../doctors.html">Doctors</a>
+      <span class="sep"><i class="fa fa-angle-right"></i></span>
+      <span class="current">Dr. Deepak Megur</span>
+    </div>
+  </div>
+</div>
+
+<!-- PROFILE SECTION -->
+<section style="padding: 80px 0; background: #fafafa;">
+  <div class="sec-container">
+    <div class="doctor-profile-container">
+      
+      <!-- Left Column: Sidebar -->
+      <div class="doctor-sidebar">
+        <img src="../images/Home/Dr-Deepak-Pic-300x300-removebg-preview.png" alt="Dr. Deepak Megur" class="doctor-img">
+        <h3 class="doctor-meta-title">Dr. Deepak Megur</h3>
+        <p class="doctor-meta-sub">MBBS, DOMS, FRCS (UK)</p>
+        
+        <ul class="doctor-info-list">
+          <li><i class="fas fa-phone"></i> <span>+91 88844 84200</span></li>
+          <li><i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span></li>
+          <li><i class="fas fa-map-marker-alt"></i> <span>Bidar Branch</span></li>
+        </ul>
+
+        <div class="doctor-socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+
+        <div class="emergency-box">
+          <h4>Emergency Cases</h4>
+          <p>8884484200</p>
+        </div>
+      </div>
+
+      <!-- Right Column: Details -->
+      <div class="doctor-main-content">
+        <h2>Biography</h2>
+        <div class="doctor-bio-text">
+          <p>Dr. Deepak Megur completed his post-graduation in ophthalmology from Minto Eye Hospital Bangalore and FRCS in 1999 from Edinburgh University. He has been in private practice since 2000.</p>
+          <p>Presently, he is a consultant at Megur Eye Care Centre, Bidar and heads the Cataract and Glaucoma departments. He is committed to providing compassionate patient care.</p>
+          <p>He specialises in complex cataract surgeries and is passionate about teaching surgery to his younger colleagues.</p>
+          <p>He keenly pursues clinical research and academics, has presented scientific research papers in various national and international conferences, and is invited as faculty in many State and National level conferences. He has participated as an instructor in instruction courses in various international meetings including ASCRS, ESCRS, APAO, and AIOC.</p>
+          <p>He has presented papers, posters, and videos at ASCRS 2013 & 2015, ESCRS 2014, APACRS 2014, APAO 2017, and ESCRS 2018 AIOC conferences.</p>
+          <p>He has publications in national and state peer-reviewed journals.</p>
+          
+          <h3 style="font-family: 'Rajdhani', sans-serif; font-size: 22px; font-weight: 700; color: #29166f; margin: 30px 0 15px 0;">Awards & Recognitions</h3>
+          <p>He is a recipient of:</p>
+          <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #555; line-height: 1.6; margin-bottom: 25px;">
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>“Basheer Mekhri second best paper award” in 2002 Karnataka Ophthalmic Society Conference (KOSC) Manipal.</span></li>
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>“M. Joshi, overall best paper award” in 2008 KOSC Shimoga.</span></li>
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>Best paper of the cataract session in All India Ophthalmological Society Conference 2009 at Kolkata.</span></li>
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>Best Video Award in 2010 KOSC Udupi.</span></li>
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>Best Video award at 2010 Glaucoma Society of India conference New Delhi.</span></li>
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>Best Video Award at KOSC 2013 (Hassan).</span></li>
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>Best Paper of the session at APACRS 2014 at Jaipur.</span></li>
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>Ratnakar Mullerpaten award (3rd best paper) at KOSC 2016 Udupi.</span></li>
+            <li style="display: flex; align-items: flex-start; gap: 10px;"><i class="fa fa-award" style="color: #29166f; margin-top: 4px;"></i><span>Best Cataract Surgery Paper KOSC 2017 – Bangalore.</span></li>
+          </ul>
+        </div>
+
+        <div class="schedule-section">
+          <h3>Appointment Schedules</h3>
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monday</td>
+                <td>6:00pm - 8:00pm</td>
+                <td><a href="../appointment.html" class="book-btn">Book <i class="fa fa-angle-right"></i></a></td>
+              </tr>
+              <tr>
+                <td>Tuesday</td>
+                <td>10:30am - 3:00pm</td>
+                <td><a href="../appointment.html" class="book-btn">Book <i class="fa fa-angle-right"></i></a></td>
+              </tr>
+              <tr>
+                <td>Tuesday</td>
+                <td>6:00pm - 8:00pm</td>
+                <td><a href="../appointment.html" class="book-btn">Book <i class="fa fa-angle-right"></i></a></td>
+              </tr>
+              <tr>
+                <td>Friday</td>
+                <td>6:00pm - 8:00pm</td>
+                <td><a href="../appointment.html" class="book-btn">Book <i class="fa fa-angle-right"></i></a></td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>6:00pm - 8:00pm</td>
+                <td><a href="../appointment.html" class="book-btn">Book <i class="fa fa-angle-right"></i></a></td>
+              </tr>
+              <tr>
+                <td>Sunday</td>
+                <td>10:00am - 12:30pm</td>
+                <td><a href="../appointment.html" class="book-btn">Book <i class="fa fa-angle-right"></i></a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div id="ftr"></div>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/918884484200" class="wa-fab" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button class="btt-btn" id="bttBtn"><i class="fa fa-angle-up"></i></button>
+
+<script>
+document.getElementById('ftr').innerHTML='<footer class="site-footer"> <div class="footer-top"> <div class="sec-container footer-grid"> <div class="fw col-info"> <img src="../images/Home/Megurelogo3.png" alt="Megur Eye Care Centre" class="footer-logo" onerror="this.style.display=\'none\'"> <div class="footer-quick-links-section"> <h3>Quick Links</h3> <ul class="footer-quick-links-list"> <li><a href="../career.html">Career</a></li> <li><span class="footer-static-text">Blog</span></li> <li><a href="../video.html">Videos</a></li> <li><a href="../testimonials.html">Testimonials</a></li> </ul> </div> <div class="helpline-wrapper"> <a href="tel:08482419161" class="mobile-only-link"><img src="../images/Home/helpline umber.png" alt="Helpline Number 08482-419161" class="helpline-img"></a> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">MAIN BRANCH</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Behind akkamahadevi college, Bidar 585401 Karnataka, Mon. to Sat - 10:00 am to 3:00 pm, 4:00 pm to 8:00 pm, Sunday -10:00 am to 1:00 pm.</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>9483442703, 8884484200</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">PERIPHERAL CENTER</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Megur Eye Care Centre Tripurant Road, Basavakalyan 585327 Dist: Bidar KARNATAKA, Wed & Thur. 10:00 am. to 6:00 pm, Sunday - 10:00 am to 2:00 pm</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>9483442714, 8884484201</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> <div class="fw col-location"> <h3>Our Location</h3> <h4 class="loc-branch-title">PERIPHERAL CENTER</h4> <div class="loc-info-list"> <div class="loc-item"> <i class="fas fa-map-marker-alt"></i> <span>Megur Eye Care Centre Behind anurag theater, Zaheerabad 502 220 TELANGANA, Mon. to Sat -10:00 am. to 6:00 pm.</span> </div> <div class="loc-item"> <i class="fas fa-phone"></i> <span>8884484202, 8884484224</span> </div> <div class="loc-item"> <i class="fas fa-envelope"></i> <span>umegur@rediffmail.com</span> </div> </div> </div> </div> </div> <div class="footer-bottom"> <div class="sec-container"> <p>&copy; Copyright Megur Eye Care 2017. All Right Reserved. Designed and Developed by <a href="https://hiideals.com/" target="_blank">Hiideals</a></p> </div> </div> </footer>';
+var btn=document.getElementById('bttBtn');
+window.addEventListener('scroll',function(){btn.style.display=window.scrollY>300?'flex':'none';});
+btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+function toggleSearch(){var ex=document.querySelector('.search-overlay-div');if(ex){ex.remove();return;}var d=document.createElement('div');d.className='search-overlay-div';d.style.cssText='position:fixed;inset:0;background:rgba(41,22,111,.93);z-index:9999;display:flex;align-items:center;justify-content:center;';d.innerHTML='<div style="width:90%;max-width:560px;position:relative;"><input type="text" placeholder="Search…" autofocus style="width:100%;padding:18px 56px 18px 20px;font-size:22px;border:none;border-radius:4px;"><button onclick="this.closest(\'.search-overlay-div\').remove()" style="position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:30px;background:none;border:none;cursor:pointer;color:#666;">&times;</button></div>';d.addEventListener('click',function(e){if(e.target===d)d.remove();});document.body.appendChild(d);d.querySelector('input').focus();}
+</script>
+</body>
+</html>
